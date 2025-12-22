@@ -3,7 +3,7 @@ const axios = require('axios');
 const testExpressValidator = async () => {
     try {
         const response = await axios.post('http://localhost:3000/user', {
-            username: 'azizah',
+            username: 'nazwa',
             email: 'invalidemail.com',
         });
         console.log('Response from /user (express-validator):', response.data);
@@ -15,7 +15,7 @@ const testExpressValidator = async () => {
 const testJoiValidator = async () => {
     try {
         const response = await axios.post('http://localhost:3000/user-joi', {
-            username: 'nayo',
+            username: 'suki',
             email: 'invalidemail.com',
         });
         console.log('Response from /user-joi (Joi):', response.data);
